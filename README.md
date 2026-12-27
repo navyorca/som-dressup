@@ -4,4 +4,4 @@
 
 https://navyorca.github.io/som-dressup/
 
-배경음(YouTube 오디오 라이브러리): Splashing Around - The Green Orbs · Hulu Ukulele - Chris Haugen · Starlight on the Water - Chris Haugen
+배경음: 바다 오르골(직접 지은 곡)
